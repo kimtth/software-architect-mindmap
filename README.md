@@ -58,6 +58,7 @@ Software_Architecture_Mindmap.png: Application development, Cloud Computing, and
 - [Microsoft .NET Application Architecture - Reference Apps](https://github.com/dotnet-architecture/eShopOnWeb): Example online store built with ASP.NET Core
 - [System Design Fight Club](https://github.com/systemdesignfightclub/SDFC): Example system design discussions
 - [System Design - Neo Kim](https://github.com/systemdesign42/system-design): Concept notes and interview prep
+- [Grokking System Design](https://github.com/design-gurus/grokking-system-design): System design patterns, question walkthroughs, and deep dives; interview study
 - [Awesome System Design Resources](https://github.com/ashishps1/awesome-system-design-resources): Links for system design interview study
 - [Awesome Low Level Design (LLD) / Object Oriented Design (OOD)](https://github.com/ashishps1/awesome-low-level-design): Class and object design; interview practice
 - [Awesome Engineering Articles](https://github.com/ashishps1/awesome-engineering-articles): Engineering articles from technology companies
